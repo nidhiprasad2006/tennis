@@ -1,6 +1,5 @@
-# Tennis Fun Facts
+# Welcome to My Site
 
-- Tennis **originated in France** in the 12th century.
-- The longest match ever played lasted *11 hours and 5 minutes* (Wimbledon, 2010).
-- "Love" (zero) comes from the French word *l'oeuf*, meaning "egg."
-- Players are expected to **call their own faults** in most matches.
+Hi, I'm Nidhi! This is my little corner of the internet for CSE29.
+
+Check out my [tennis fun facts page](./tennis.md)!
